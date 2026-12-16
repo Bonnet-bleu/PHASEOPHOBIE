@@ -49,19 +49,19 @@ On n'est jamais mieux servi que par soi-même, dit-on ! **Alors je l'ai construi
 
 ### Usage courant et descriptif
 
-* **Phaséophobe** `a.ze.ɔ.fɔb\` *(nom et adjectif)*
+* **Phaséophobe** `\fa.ze.ɔ.fɔb\` *(nom et adjectif)*
 
   **Définition :** Désigne une personne (ou une créature) qui souffre de phaséophobie, c'est-à-dire d'une peur irrationnelle et intense de toutes les espèces de haricots.
 
   **Exemple :** *Depuis qu'il a mangé son fruit du démon de l'Oni, Rikki est devenu totalement **phaséophobe** et détale dès qu'il aperçoit un bol de flageolets.*
 
-* **Phaséophobie** `a.ze.ɔ.fɔ.bi\` *(nom féminin)*
+* **Phaséophobie** `\fa.ze.ɔ.fɔ.bi\` *(nom féminin)*
 
   **Définition :** Phobie spécifique désignant une peur irrationnelle, intense et incontrôlable de toutes les espèces de haricots (graines, gousses ou plats en contenant).
 
   **Exemple :** *Malgré sa force colossale sous sa forme d'Oni, Rikki est totalement paralysé par sa **phaséophobie** dès qu'on lui lance une poignée de haricots grillés.*
 
-* **Phaséophobique** `a.ze.ɔ.fɔ.bik\` *(adjectif)*
+* **Phaséophobique** `\fa.ze.ɔ.fɔ.bik\` *(adjectif)*
 
   **Définition :** Qui a rapport à la phaséophobie, qui en présente les symptômes ou qui déclenche une terreur liée aux haricots.
 
@@ -93,7 +93,7 @@ On n'est jamais mieux servi que par soi-même, dit-on ! **Alors je l'ai construi
 
   **Exemple :** *L'équipage a tenté une thérapie **anti-phaséophobie** en lui montrant des dessins de haricots verts, mais Rikki a découpé le cahier en deux.*
 
-* **Phaséophobisme** `a.ze.ɔ.fɔ.bism\` *(nom masculin)*
+* **Phaséophobisme** `\fa.ze.ɔ.fɔ.bism\` *(nom masculin)*
 
   **Définition :** Attitude systématique ou doctrine consistant à bannir et fuir tout haricot de son environnement quotidien.
 
@@ -101,13 +101,13 @@ On n'est jamais mieux servi que par soi-même, dit-on ! **Alors je l'ai construi
 
 ### Les antonymes (le contraire)
 
-* **Phaséophilie** `a.ze.ɔ.fi.li\` *(nom féminin)*
+* **Phaséophilie** `\fa.ze.ɔ.fi.li\` *(nom féminin)*
 
   **Définition :** Attirance marquée, passion ou goût prononcé pour les haricots sous toutes leurs formes (culinaire, botanique ou stratégique).
 
   **Exemple :** *Par pure **phaséophilie**, le cuisinier du bord collectionne toutes les variétés de haricots de Grand Line.*
 
-* **Phaséophile** `a.ze.ɔ.fil\` *(nom et adjectif)*
+* **Phaséophile** `\fa.ze.ɔ.fil\` *(nom et adjectif)*
 
   **Définition :** Personne qui adore les haricots, ou adversaire malin qui les utilise volontairement comme arme contre un Oni.
 
