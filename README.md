@@ -3,7 +3,7 @@
 ## Antériorité
 
 * **Date : Décembre 2026**
-* **Dépôt et horodatage : Ce mot français** (et dans les langues romanes/anglo-saxonnes) et sa famille lexicale n'existaient pas. Cette publication sur GitHub actent leur création.
+* **Dépôt et horodatage : Ce mot français** (et dans les langues romanes/anglo-saxonnes) et sa famille lexicale n'existaient pas. Cette publication sur GitHub acte leur création.
 
 ---
 
@@ -16,7 +16,7 @@
 <br>
 <br>
 
-**Brève ouverture sur le OC VERSE !** Rikki Chadwick est un personnage fictif appartenant à mon fan-univers inspiré de l'œuvre d'Eiichiro Oda, *One Piece*. Il fait partie d'un équipage pirate et détient les pouvoirs du ***Hito Hito no Mi*, modèle Oni** (« Fruit de l'Humain, modèle Oni » — Fruit du Démon de type Zoan Mythique lui permettant de se transformer en un ogre-démon cornus, massifs et redoutables du folklore nippon). Pour approfondir son *character building*, j'ai doté ce dernier d'un trait caractéristique bien particulier : **la phobie des haricots !** Si vous lisez *One Piece*, vous saurez apprécier ce brin d'humour. Et si vous avez lu la note du début ou bien, que la mythologie et les traditions japonaises n'ont plus aucun secret pour vous, vous saurez que ce choix ne doit rien au hasard.
+**Brève ouverture sur le OC VERSE !** Rikki Chadwick est un personnage fictif appartenant à mon fan-univers inspiré de l'œuvre d'Eiichiro Oda, *One Piece*. Il fait partie d'un équipage pirate et détient les pouvoirs du ***Hito Hito no Mi*, modèle Oni** (« Fruit de l'Humain, modèle Oni » — Fruit du Démon de type Zoan Mythique lui permettant de se transformer en un ogre-démon cornu, massif et redoutable du folklore nippon). Pour approfondir son *character building*, j'ai doté ce dernier d'un trait caractéristique bien particulier : **la phobie des haricots !** Si vous lisez *One Piece*, vous saurez apprécier ce brin d'humour. Et si vous avez lu la note du début ou bien, que la mythologie et les traditions japonaises n'ont plus aucun secret pour vous, vous saurez que ce choix ne doit rien au hasard.
 
 Or, en cherchant à nommer cette aversion particulière, un **vide lexical** est apparu : impossible de mettre un nom exact sur cette phobie ! Si les dictionnaires de langue, les dictionnaires médicaux, les lexiques de phobies et Internet lui-même, regorgent de termes savants pour désigner ou répertorier les phobies les plus rares et les plus insolites — de la *lachanophobie* (la peur des légumes en général) à l'*anatidaephobie* (la peur d'être observé par un canard, inventée par Gary Larson dans sa bande dessinée *The Far Side*) —, **aucun substantif ni adjectif français ou autre ne permettait jusqu'ici de désigner précisément la peur spécifique des haricots.**
 
@@ -190,7 +190,7 @@ Pour toute autre extension possible, plutôt que d'entamer une chasse aux combin
 * `n = 1, m = 2 ⟹` **megaphaséokenzord…**
 <br>
 
-## Tableau ( exhaustive )
+## Tableau ( exhaustif )
 
 | **Terme et morphologie** | **Définition** | **Exemple d'utilisation** |
 | :--- | :--- | :--- |
